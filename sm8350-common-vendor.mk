@@ -388,5 +388,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dsp@1.0 \
     qseecomd \
     vendor.qti.hardware.qteeconnector@1.0 \
+    libcdsprpc \
+    libqrtr
 
 
